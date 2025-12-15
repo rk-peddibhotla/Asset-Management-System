@@ -1,0 +1,84 @@
+<mat-card>
+    <mat-card-header>
+        <h1>Add New Category</h1>
+    </mat-card-header>
+
+    <mat-card-content [formGroup]="newCategory">
+        <mat-form-field color="accent">
+            <mat-label>Category</mat-label>
+            <input matInput formControlName="category">
+        </mat-form-field>
+
+        <mat-form-field color="accent">
+            <mat-label>SubCategory</mat-label>
+            <input matInput formControlName="subCategory">
+        </mat-form-field>
+
+        <button mat-stroked-button color="accent" 
+                [disabled]="newCategory.invalid" (click)="addNewCategory()">
+            <span>Add</span>
+        </button>
+
+    </mat-card-content>
+</mat-card>
+
+
+
+<mat-card>
+    <mat-card-header>
+        <h1>Add New Asset</h1>
+    </mat-card-header>
+
+
+    <mat-card-content [formGroup]="newAsset">
+
+        <mat-form-field color="accent" class="asset-name">
+            <mat-label>Asset Name</mat-label>
+            <input matInput formControlName="name">
+        </mat-form-field>
+
+         <mat-form-field color="accent" class="asset-manufacturer">
+            <mat-label>Asset Manufacturer</mat-label>
+            <input matInput formControlName="manufacturer">
+        </mat-form-field>
+
+         <mat-form-field color="accent" class="asset-price">
+            <mat-label>Asset Price</mat-label>
+            <input matInput formControlName="price">
+        </mat-form-field>
+
+        <mat-form-field color="accent" class="category-select">
+            <mat-label>Category</mat-label>
+            <mat-select formControlName="category" #categorySelect>
+                @for (option of categoryOptions; track categoryOptions) {
+                <mat-option [value]="option.value">
+                    {{ option.displayValue }}
+                </mat-option>
+
+                }
+            </mat-select>
+        </mat-form-field>
+
+        <button mat-stroked-button color="accent" [disabled]="newAsset.invalid || categorySelect.empty"  (click)="addNewAsset()">
+            <span>Add</span>
+        </button>
+    </mat-card-content>
+</mat-card>
+
+
+<mat-card>
+    <mat-card-header>
+        <h1>Delete Existing Asset</h1>
+    </mat-card-header>
+
+    <mat-card-content>
+        <mat-form-field color="accent">
+            <mat-label>Asset ID</mat-label>
+            <input matInput [formControl]="deleteAsset">
+        </mat-form-field>
+
+        <button mat-stroked-button color="accent" [disabled]="deleteAsset.invalid" (click)="deleteExistingAsset()">
+            <span>Delete</span>
+        </button>
+    </mat-card-content>
+</mat-card>

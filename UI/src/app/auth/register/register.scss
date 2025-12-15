@@ -1,0 +1,72 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 2rem;
+
+  // Make responsive for small screens
+  @media (max-width: 900px) {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .register-card {
+    flex: 1 1 400px;
+    padding: 1.5rem;
+    border-radius: 16px;
+    max-width: 450px;
+
+    mat-card-title {
+      text-align: center;
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .full-width {
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+  }
+
+  .info-card {
+    flex: 1 1 300px;
+    max-width: 400px;
+    padding: 1rem;
+    border-radius: 16px;
+    background-color: var(--mat-sys-surface-container-highest);
+
+    mat-card-title {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    ul {
+      padding-left: 1rem;
+      li {
+        margin-bottom: 1rem;
+        font-size: 1rem;
+        line-height: 1.6; 
+      }
+    }
+  }
+
+  .login-link {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+
+    a {
+        color: var(--mat-sys-primary);
+        text-decoration: none;
+        font-weight: 500;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+  }
+  
+
+}

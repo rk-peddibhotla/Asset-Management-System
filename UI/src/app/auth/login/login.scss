@@ -1,0 +1,51 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  margin: 3rem 1rem;
+
+  .login-card {
+    width: 380px;
+    padding: 2rem;
+    border-radius: 16px;
+
+    mat-card-title {
+      text-align: center;
+      font-size: 1.6rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .full-width {
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+
+    mat-checkbox {
+      margin-bottom: 1.5rem;
+    }
+
+    .register-link {
+      text-align: center;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+
+      a {
+        color: var(--mat-sys-primary);
+        text-decoration: none;
+        font-weight: 500;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+
+  .error-box {
+    color: #fff;
+    background: #e53935;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    text-align: center;
+  }
+}

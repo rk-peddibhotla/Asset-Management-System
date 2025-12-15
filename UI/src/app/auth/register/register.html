@@ -1,0 +1,75 @@
+<div class="register-container">
+  <mat-card class="register-card">
+    <mat-card-title>Create Account</mat-card-title>
+    <mat-card-content>
+      <form [formGroup]="registerForm">
+
+        <!-- Full Name -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Full Name</mat-label>
+          <input matInput formControlName="fullName" />
+          <mat-error>Field is required!</mat-error>
+        </mat-form-field>
+
+        <!-- Email -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Email</mat-label>
+          <input matInput formControlName="email" />
+          <mat-error>Field is required!</mat-error>
+        </mat-form-field>
+
+        <!-- Mobile -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Mobile Number</mat-label>
+          <input matInput formControlName="mobile" />
+          <mat-error>Field is required!</mat-error>
+        </mat-form-field>
+
+        <!-- Password -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Password</mat-label>
+          <input matInput type="password" formControlName="password" />
+          <mat-error>Field is required!</mat-error>
+        </mat-form-field>
+
+        <!-- Confirm Password -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Confirm Password</mat-label>
+          <input matInput type="password" formControlName="rpassword" />
+          <mat-error>Field is required!</mat-error>
+        </mat-form-field>
+
+        <!-- Submit -->
+        <button
+          mat-raised-button
+          color="primary"
+          class="full-width"
+          type="submit"
+          [disabled]="registerForm.invalid" (click)="register()">
+          Register
+        </button>
+
+        <div class="login-link">
+          Already have an account?
+          <a routerLink="/login">Login</a>
+        </div>
+
+      </form>
+    </mat-card-content>
+  </mat-card>
+
+  <!-- Rules -->
+  <mat-card class="info-card">
+    <mat-card-title>Asset Rules</mat-card-title>
+    <mat-card-content>
+      <ul>
+        <li>After you create an account, an approval request will be sent to the admin.</li>
+        <li>You can have a maximum of 3 active asset orders at a time.</li>
+        <li>Each asset can be kept for a maximum of 10 days.</li>
+        <li>If not returned in 10 days, you will receive an email reminder.</li>
+        <li>From day 11, a fine of $10/day is applied.</li>
+        <li>If fines exceed $100 or assets are damaged, admin may block your account.</li>
+      </ul>
+    </mat-card-content>
+  </mat-card>
+</div>

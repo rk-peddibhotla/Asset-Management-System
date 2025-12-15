@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.csproj.user
+
+# .NET
+bin/
+obj/
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# IDE
+.vscode/
+
+# App secrets
+appsettings.Development.json

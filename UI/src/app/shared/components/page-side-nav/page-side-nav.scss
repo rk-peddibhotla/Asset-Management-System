@@ -1,0 +1,36 @@
+mat-card {
+  margin: 0.5rem auto 0;
+  width: 90%;
+  border: 1px solid white;
+
+  h1 {
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+mat-card-content {
+  padding: 1rem;
+}
+
+mat-nav-list {
+  margin-top: 1rem;
+
+  a {
+    font-size: 1.1rem;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: var(--mat-sys-surface-container-highest);
+    }
+
+    &.active-link {
+      background-color: var(--mat-sys-surface-container);
+      color: var(--mat-sys-on-surface-container);
+    }
+  }
+}
