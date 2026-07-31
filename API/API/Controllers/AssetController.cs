@@ -263,8 +263,7 @@ namespace API.Controllers
                                     <p>Hi {user.FullName},</p>
 
                                     <p> Your account <stong>has been approved</strong> by admin.</p>
-                                    <p> Now you can login to your account. <
-                                    /p>
+                                    <p> Now you can login to your account. </p>
 
                                     <br>
                                     <p>Regards,<br/>

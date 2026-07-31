@@ -16,3 +16,6 @@ dist/
 
 # App secrets
 appsettings.Development.json
+
+#Test key
+Mail Test Key.png
